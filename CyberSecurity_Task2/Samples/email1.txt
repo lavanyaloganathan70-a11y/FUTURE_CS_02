@@ -1,0 +1,49 @@
+=== EMAIL SAMPLE ===
+
+Subject:
+URGENT: Your Office 365 account will be suspended in 24 hours
+
+Sender Name:
+Microsoft
+
+Sender Email:
+security-alerts@micr0sft365.io
+
+Recipient:
+employee@company.com
+
+Date:
+28 April 2026
+
+----------------------------------------
+
+Email Body:
+
+Dear User,
+
+We have detected suspicious activity on your Office 365 account. Your account will be automatically suspended within 24 hours unless you verify your identity immediately.
+
+Click here to verify your account:
+https://office365-verification.secure-login.io
+
+If you do not complete this verification process, you will lose access to all your emails, documents and Office applications.
+
+Microsoft Security Team
+
+----------------------------------------
+
+Extracted Links:
+- https://office365-verification.secure-login.io
+
+----------------------------------------
+
+Notes (Initial Observation):
+- Urgent tone and threat of suspension
+- Fake domain (micr0sft365.io uses 0 instead of o)
+- Suspicious link not related to Microsoft
+- Generic greeting
+
+----------------------------------------
+
+Classification (After Analysis):
+Phishing (High Risk)

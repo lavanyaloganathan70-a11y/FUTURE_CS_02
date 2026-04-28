@@ -1,0 +1,51 @@
+=== EMAIL SAMPLE ===
+
+Subject:
+Critical Security Update Required - Action Needed
+
+Sender Name:
+IT Support
+
+Sender Email:
+it.support@sort-IT-Out.net
+
+Recipient:
+employee@company.com
+
+Date:
+28 April 2026
+
+----------------------------------------
+
+Email Body:
+
+Hi there,
+
+This is Mike from IT Support at Sort IT Out. We've detected a critical security vulnerability affecting all company devices. You need to install this security patch immediately to prevent a potential breach.
+
+Download and run the security update:
+https://sort-IT-Out-updates.tech/patch.exe
+
+Please complete this within the next 2 hours. If you have any issues, reply to this email.
+
+Thanks,
+Mike Thompson
+IT Support, Sort IT Out
+
+----------------------------------------
+
+Extracted Links:
+- https://sort-IT-Out-updates.tech/patch.exe
+
+----------------------------------------
+
+Notes (Initial Observation):
+- Suspicious executable file (.exe)
+- Unknown company name
+- Urgent request (2 hours)
+- External download link
+
+----------------------------------------
+
+Classification (After Analysis):
+Phishing (Malware Attack)

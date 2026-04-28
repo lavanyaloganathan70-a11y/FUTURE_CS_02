@@ -1,0 +1,49 @@
+=== EMAIL SAMPLE ===
+
+Subject:
+Immediate Action Required - Suspicious Activity Detected
+
+Sender Name:
+Lloyds Bank
+
+Sender Email:
+security@lyods-bank.net
+
+Recipient:
+customer@email.com
+
+Date:
+28 April 2026
+
+----------------------------------------
+
+Email Body:
+
+Dear Valued Customer,
+
+Our fraud detection system has identified unusual activity on your account ending in 1234. To protect your account, we have temporarily restricted access.
+
+Please verify your identity by providing your account number, online banking username and password.
+
+Click here to secure your account:
+https://lyods-bank-portal.net
+
+This security measure expires in 6 hours. Failure to respond may result in permanent account closure.
+
+----------------------------------------
+
+Extracted Links:
+- https://lyods-bank-portal.net
+
+----------------------------------------
+
+Notes (Initial Observation):
+- Requests sensitive banking information
+- Fake domain (lyods instead of lloyds)
+- Urgent deadline (6 hours)
+- Suspicious link
+
+----------------------------------------
+
+Classification (After Analysis):
+Phishing (Critical Risk)

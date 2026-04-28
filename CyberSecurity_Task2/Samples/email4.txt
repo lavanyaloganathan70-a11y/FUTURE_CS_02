@@ -1,0 +1,51 @@
+=== EMAIL SAMPLE ===
+
+Subject:
+Delivery Failed - Action Required
+
+Sender Name:
+DHL Express
+
+Sender Email:
+delivery@dhl-shipping-alerts.net
+
+Recipient:
+user@email.com
+
+Date:
+28 April 2026
+
+----------------------------------------
+
+Email Body:
+
+Dear Customer,
+
+We attempted to deliver your package today but were unable to complete delivery due to an incorrect address.
+
+Please reschedule your delivery by clicking the link below:
+
+https://dhl-delivery-reschedule.net
+
+Failure to respond within 24 hours will result in your package being returned to the sender.
+
+Thank you,
+DHL Delivery Team
+
+----------------------------------------
+
+Extracted Links:
+- https://dhl-delivery-reschedule.net
+
+----------------------------------------
+
+Notes (Initial Observation):
+- Creates urgency (24 hours)
+- Suspicious domain not official DHL
+- Generic greeting
+- Fake delivery scenario
+
+----------------------------------------
+
+Classification (After Analysis):
+Suspicious → Likely Phishing

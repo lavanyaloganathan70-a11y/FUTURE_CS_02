@@ -1,0 +1,52 @@
+=== EMAIL SAMPLE ===
+
+Subject:
+Invoice for Recent Project - Action Required
+
+Sender Name:
+Finance Department
+
+Sender Email:
+finance@company-secure.net
+
+Recipient:
+lavanya@company.com
+
+Date:
+28 April 2026
+
+----------------------------------------
+
+Email Body:
+
+Hi Lavanya,
+
+Please find attached the invoice for the recent marketing project you handled last week.
+
+Kindly review and process the payment at the earliest.
+
+Attachment: Invoice_April2026.pdf
+
+Let me know if you have any questions.
+
+Best regards,
+John Smith
+Finance Team
+
+----------------------------------------
+
+Extracted Links:
+(No links, attachment included)
+
+----------------------------------------
+
+Notes (Initial Observation):
+- Personalized email (uses name)
+- Mentions realistic work scenario
+- Suspicious attachment
+- Unknown sender domain
+
+----------------------------------------
+
+Classification (After Analysis):
+Phishing (Spear Phishing - High Risk)
